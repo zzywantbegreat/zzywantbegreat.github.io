@@ -73,17 +73,17 @@ html[data-theme="dark"] .reading-library { --shelf-card: #303033; --shelf-ink: #
       <article class="book-card" id="pde-notes">
         <p class="book-topic">偏微分方程</p>
         <h3>PDE 课堂笔记</h3>
-        <p class="book-author">111 页 · 更新至 2026 年 11 月 11 日</p>
+        <p class="book-author">40 页 · 手写笔记整理版</p>
         <div class="book-footer">
           <a class="pdf-button" href="{{ '/files/pde-notes.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="阅读 PDE 课堂笔记 PDF">阅读笔记</a>
           <a class="pdf-button" href="{{ '/files/pde-notes.pdf' | relative_url }}" download="PDE课堂笔记.pdf" aria-label="下载 PDE 课堂笔记 PDF">下载 PDF</a>
-          <a class="pdf-button" href="{{ '/files/pde-notes.tex' | relative_url }}" download="PDE课堂笔记.tex" aria-label="下载 PDE 课堂笔记 LaTeX 源文件">下载 LaTeX</a>
+          <a class="pdf-button" href="{{ '/files/pde-notes.zip' | relative_url }}" download="偏微分方程课堂笔记_LaTeX源码.zip" aria-label="下载 PDE 课堂笔记完整 LaTeX 源码">下载 LaTeX</a>
         </div>
       </article>
       <article class="book-card" id="optimization-notes">
         <p class="book-topic">最优化</p>
         <h3>最优化课堂笔记</h3>
-        <p class="book-author">zzy · 60 页</p>
+        <p class="book-author">zzy · 48 页 · 手写笔记整理版</p>
         <div class="book-footer">
           <a class="pdf-button" href="{{ '/files/optimization-course-notes.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="阅读最优化课堂笔记 PDF">阅读笔记</a>
           <a class="pdf-button" href="{{ '/files/optimization-course-notes.pdf' | relative_url }}" download="最优化课堂笔记.pdf" aria-label="下载最优化课堂笔记 PDF">下载 PDF</a>
